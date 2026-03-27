@@ -1,0 +1,10 @@
+# depslib dependency file v1.0
+1774504191 source:c:\users\user\desktop\c projects\ranker\server.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<time.h>
+	<winsock2.h>
+	<windows.h>
+	<direct.h>
+
